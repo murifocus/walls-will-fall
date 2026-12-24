@@ -1,5 +1,5 @@
 // Walls Will Fall: запуск без интернета. Трогает только файлы своей папки и только свой кэш, другие игры на том же сайте не задевает.
-const VER = '6316604068c2', HOME = self.registration.scope, MINE = 'walls-will-fall ' + HOME + ' ', NAME = MINE + VER, EXTRA = ['manifest.json', 'icon-32.png', 'icon-192.png'];
+const VER = 'd90b96e303ef', HOME = self.registration.scope, MINE = 'walls-will-fall ' + HOME + ' ', NAME = MINE + VER, EXTRA = ['manifest.json', 'icon-32.png', 'icon-192.png'];
 // страница берётся, только если это та же версия, что и этот файл: на сайт могли успеть выложить не всё
 async function fill() {
   const r = await fetch(HOME, { cache: 'no-cache', credentials: 'same-origin' }); if (!r.ok) throw new Error('page ' + r.status);
